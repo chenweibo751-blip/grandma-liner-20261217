@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Gran's daily walk, honestly reported at last."""
+"""Gran's daily walk, honestly reported at last.
+
+Revision: two trips while grandpa naps is the escalation.
+"""
 
 import os
 from pathlib import Path
